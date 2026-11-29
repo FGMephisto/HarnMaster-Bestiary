@@ -10,3 +10,10 @@ usersettings/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Fantasy Grounds Unity local runtime & window state
+CampaignRegistry.lua
+db.script.*.xml
+extensionstate.xml
+modulestate.xml
+windowstate.xml
